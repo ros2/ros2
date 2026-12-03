@@ -2,19 +2,19 @@ repositories:
   ament/ament_cmake:
     type: git
     url: https://github.com/ament/ament_cmake.git
-    version: 2.7.3
+    version: 2.7.6
   ament/ament_index:
     type: git
     url: https://github.com/ament/ament_index.git
-    version: 1.11.0
+    version: 1.11.4
   ament/ament_lint:
     type: git
     url: https://github.com/ament/ament_lint.git
-    version: 0.19.2
+    version: 0.19.3
   ament/ament_package:
     type: git
     url: https://github.com/ament/ament_package.git
-    version: 0.17.2
+    version: 0.17.3
   ament/google_benchmark_vendor:
     type: git
     url: https://github.com/ament/google_benchmark_vendor.git
@@ -30,11 +30,11 @@ repositories:
   eProsima/Fast-CDR:
     type: git
     url: https://github.com/eProsima/Fast-CDR.git
-    version: v2.3.0
+    version: v2.3.8
   eProsima/Fast-DDS:
     type: git
     url: https://github.com/eProsima/Fast-DDS.git
-    version: v3.2.2
+    version: v3.2.6
   eProsima/foonathan_memory_vendor:
     type: git
     url: https://github.com/eProsima/foonathan_memory_vendor.git
@@ -50,15 +50,15 @@ repositories:
   gazebo-release/gz_cmake_vendor:
     type: git
     url: https://github.com/gazebo-release/gz_cmake_vendor.git
-    version: 0.2.2
+    version: 0.3.7
   gazebo-release/gz_math_vendor:
     type: git
     url: https://github.com/gazebo-release/gz_math_vendor.git
-    version: 0.2.3
+    version: 0.2.10
   gazebo-release/gz_utils_vendor:
     type: git
     url: https://github.com/gazebo-release/gz_utils_vendor.git
-    version: 0.2.2
+    version: 0.3.3
   osrf/osrf_pycommon:
     type: git
     url: https://github.com/osrf/osrf_pycommon.git
@@ -70,15 +70,15 @@ repositories:
   ros-perception/image_common:
     type: git
     url: https://github.com/ros-perception/image_common.git
-    version: 6.1.2
+    version: 6.1.4
   ros-perception/laser_geometry:
     type: git
     url: https://github.com/ros-perception/laser_geometry.git
-    version: 2.10.1
+    version: 2.10.2
   ros-perception/point_cloud_transport:
     type: git
     url: https://github.com/ros-perception/point_cloud_transport.git
-    version: 5.1.3
+    version: 5.1.9
   ros-planning/navigation_msgs:
     type: git
     url: https://github.com/ros-planning/navigation_msgs.git
@@ -94,19 +94,19 @@ repositories:
   ros-visualization/interactive_markers:
     type: git
     url: https://github.com/ros-visualization/interactive_markers.git
-    version: 2.7.0
+    version: 2.7.1
   ros-visualization/python_qt_binding:
     type: git
     url: https://github.com/ros-visualization/python_qt_binding.git
-    version: 2.3.1
+    version: 2.3.2
   ros-visualization/qt_gui_core:
     type: git
     url: https://github.com/ros-visualization/qt_gui_core.git
-    version: 2.9.1
+    version: 2.9.3
   ros-visualization/rqt:
     type: git
     url: https://github.com/ros-visualization/rqt.git
-    version: 1.9.0
+    version: 1.9.3
   ros-visualization/rqt_action:
     type: git
     url: https://github.com/ros-visualization/rqt_action.git
@@ -114,39 +114,39 @@ repositories:
   ros-visualization/rqt_bag:
     type: git
     url: https://github.com/ros-visualization/rqt_bag.git
-    version: 2.0.2
+    version: 2.0.4
   ros-visualization/rqt_console:
     type: git
     url: https://github.com/ros-visualization/rqt_console.git
-    version: 2.3.1
+    version: 2.3.2
   ros-visualization/rqt_graph:
     type: git
     url: https://github.com/ros-visualization/rqt_graph.git
-    version: 1.7.0
+    version: 1.7.1
   ros-visualization/rqt_msg:
     type: git
     url: https://github.com/ros-visualization/rqt_msg.git
-    version: 1.6.0
+    version: 1.6.2
   ros-visualization/rqt_plot:
     type: git
     url: https://github.com/ros-visualization/rqt_plot.git
-    version: 1.6.3
+    version: 1.6.4
   ros-visualization/rqt_publisher:
     type: git
     url: https://github.com/ros-visualization/rqt_publisher.git
-    version: 1.9.0
+    version: 1.9.1
   ros-visualization/rqt_py_console:
     type: git
     url: https://github.com/ros-visualization/rqt_py_console.git
-    version: 1.4.0
+    version: 1.4.1
   ros-visualization/rqt_reconfigure:
     type: git
     url: https://github.com/ros-visualization/rqt_reconfigure.git
-    version: 1.7.0
+    version: 1.7.1
   ros-visualization/rqt_service_caller:
     type: git
     url: https://github.com/ros-visualization/rqt_service_caller.git
-    version: 1.4.0
+    version: 1.4.1
   ros-visualization/rqt_shell:
     type: git
     url: https://github.com/ros-visualization/rqt_shell.git
@@ -158,15 +158,15 @@ repositories:
   ros-visualization/rqt_topic:
     type: git
     url: https://github.com/ros-visualization/rqt_topic.git
-    version: 1.8.1
+    version: 1.8.2
   ros-visualization/tango_icons_vendor:
     type: git
     url: https://github.com/ros-visualization/tango_icons_vendor.git
-    version: 0.4.0
+    version: 0.4.1
   ros/class_loader:
     type: git
     url: https://github.com/ros/class_loader.git
-    version: 2.8.0
+    version: 2.8.1
   ros/kdl_parser:
     type: git
     url: https://github.com/ros/kdl_parser.git
@@ -174,15 +174,15 @@ repositories:
   ros/pluginlib:
     type: git
     url: https://github.com/ros/pluginlib.git
-    version: 5.6.0
+    version: 5.6.4
   ros/resource_retriever:
     type: git
     url: https://github.com/ros/resource_retriever.git
-    version: 3.7.0
+    version: 3.7.1
   ros/robot_state_publisher:
     type: git
     url: https://github.com/ros/robot_state_publisher.git
-    version: 3.4.2
+    version: 3.4.4
   ros/ros_environment:
     type: git
     url: https://github.com/ros/ros_environment.git
@@ -190,7 +190,7 @@ repositories:
   ros/ros_tutorials:
     type: git
     url: https://github.com/ros/ros_tutorials.git
-    version: 1.9.3
+    version: 1.9.4
   ros/urdfdom:
     type: git
     url: https://github.com/ros/urdfdom.git
@@ -202,11 +202,11 @@ repositories:
   ros2/ament_cmake_ros:
     type: git
     url: https://github.com/ros2/ament_cmake_ros.git
-    version: 0.14.3
+    version: 0.14.8
   ros2/common_interfaces:
     type: git
     url: https://github.com/ros2/common_interfaces.git
-    version: 5.5.0
+    version: 5.5.3
   ros2/console_bridge_vendor:
     type: git
     url: https://github.com/ros2/console_bridge_vendor.git
@@ -214,7 +214,7 @@ repositories:
   ros2/demos:
     type: git
     url: https://github.com/ros2/demos.git
-    version: 0.36.1
+    version: 0.36.6
   ros2/eigen3_cmake_module:
     type: git
     url: https://github.com/ros2/eigen3_cmake_module.git
@@ -222,23 +222,23 @@ repositories:
   ros2/example_interfaces:
     type: git
     url: https://github.com/ros2/example_interfaces.git
-    version: 0.13.0
+    version: 0.13.1
   ros2/examples:
     type: git
     url: https://github.com/ros2/examples.git
-    version: 0.20.5
+    version: 0.20.7
   ros2/geometry2:
     type: git
     url: https://github.com/ros2/geometry2.git
-    version: 0.41.1
+    version: 0.41.10
   ros2/launch:
     type: git
     url: https://github.com/ros2/launch.git
-    version: 3.8.2
+    version: 3.8.10
   ros2/launch_ros:
     type: git
     url: https://github.com/ros2/launch_ros.git
-    version: 0.28.2
+    version: 0.28.7
   ros2/libyaml_vendor:
     type: git
     url: https://github.com/ros2/libyaml_vendor.git
@@ -246,7 +246,7 @@ repositories:
   ros2/message_filters:
     type: git
     url: https://github.com/ros2/message_filters.git
-    version: 7.1.1
+    version: 7.1.12
   ros2/mimick_vendor:
     type: git
     url: https://github.com/ros2/mimick_vendor.git
@@ -266,75 +266,75 @@ repositories:
   ros2/rcl:
     type: git
     url: https://github.com/ros2/rcl.git
-    version: 10.1.1
+    version: 10.1.5
   ros2/rcl_interfaces:
     type: git
     url: https://github.com/ros2/rcl_interfaces.git
-    version: 2.3.0
+    version: 2.3.2
   ros2/rcl_logging:
     type: git
     url: https://github.com/ros2/rcl_logging.git
-    version: 3.2.2
+    version: 3.2.4
   ros2/rclcpp:
     type: git
     url: https://github.com/ros2/rclcpp.git
-    version: 29.5.2
+    version: 29.5.12
   ros2/rclpy:
     type: git
     url: https://github.com/ros2/rclpy.git
-    version: 9.1.1
+    version: 9.1.8
   ros2/rcpputils:
     type: git
     url: https://github.com/ros2/rcpputils.git
-    version: 2.13.4
+    version: 2.13.6
   ros2/rcutils:
     type: git
     url: https://github.com/ros2/rcutils.git
-    version: 6.9.7
+    version: 6.9.12
   ros2/realtime_support:
     type: git
     url: https://github.com/ros2/realtime_support.git
-    version: 0.18.3
+    version: 0.18.4
   ros2/rmw:
     type: git
     url: https://github.com/ros2/rmw.git
-    version: 7.8.2
+    version: 7.8.3
   ros2/rmw_connextdds:
     type: git
     url: https://github.com/ros2/rmw_connextdds.git
-    version: 1.1.0
+    version: 1.1.2
   ros2/rmw_cyclonedds:
     type: git
     url: https://github.com/ros2/rmw_cyclonedds.git
-    version: 4.0.2
+    version: 4.0.4
   ros2/rmw_dds_common:
     type: git
     url: https://github.com/ros2/rmw_dds_common.git
-    version: 3.2.1
+    version: 5.0.0
   ros2/rmw_fastrtps:
     type: git
     url: https://github.com/ros2/rmw_fastrtps.git
-    version: 9.3.2
+    version: 9.3.6
   ros2/rmw_implementation:
     type: git
     url: https://github.com/ros2/rmw_implementation.git
-    version: 3.0.4
+    version: 3.0.9
   ros2/rmw_zenoh:
     type: git
     url: https://github.com/ros2/rmw_zenoh.git
-    version: 0.6.2
+    version: 0.6.10
   ros2/ros2_tracing:
     type: git
     url: https://github.com/ros2/ros2_tracing.git
-    version: 8.6.0
+    version: 8.6.1
   ros2/ros2cli:
     type: git
     url: https://github.com/ros2/ros2cli.git
-    version: 0.38.0
+    version: 0.38.6
   ros2/ros2cli_common_extensions:
     type: git
     url: https://github.com/ros2/ros2cli_common_extensions.git
-    version: 0.4.0
+    version: 0.4.1
   ros2/ros_testing:
     type: git
     url: https://github.com/ros2/ros_testing.git
@@ -346,11 +346,11 @@ repositories:
   ros2/rosidl:
     type: git
     url: https://github.com/ros2/rosidl.git
-    version: 4.9.5
+    version: 4.9.9
   ros2/rosidl_core:
     type: git
     url: https://github.com/ros2/rosidl_core.git
-    version: 0.3.1
+    version: 0.3.2
   ros2/rosidl_dds:
     type: git
     url: https://github.com/ros2/rosidl_dds.git
@@ -358,7 +358,7 @@ repositories:
   ros2/rosidl_defaults:
     type: git
     url: https://github.com/ros2/rosidl_defaults.git
-    version: 1.7.1
+    version: 1.7.2
   ros2/rosidl_dynamic_typesupport:
     type: git
     url: https://github.com/ros2/rosidl_dynamic_typesupport.git
@@ -366,15 +366,15 @@ repositories:
   ros2/rosidl_dynamic_typesupport_fastrtps:
     type: git
     url: https://github.com/ros2/rosidl_dynamic_typesupport_fastrtps.git
-    version: 0.4.1
+    version: 0.4.2
   ros2/rosidl_python:
     type: git
     url: https://github.com/ros2/rosidl_python.git
-    version: 0.24.1
+    version: 0.24.2
   ros2/rosidl_runtime_py:
     type: git
     url: https://github.com/ros2/rosidl_runtime_py.git
-    version: 0.14.1
+    version: 0.14.3
   ros2/rosidl_typesupport:
     type: git
     url: https://github.com/ros2/rosidl_typesupport.git
@@ -382,15 +382,15 @@ repositories:
   ros2/rosidl_typesupport_fastrtps:
     type: git
     url: https://github.com/ros2/rosidl_typesupport_fastrtps.git
-    version: 3.8.0
+    version: 3.8.3
   ros2/rpyutils:
     type: git
     url: https://github.com/ros2/rpyutils.git
-    version: 0.6.2
+    version: 0.6.3
   ros2/rviz:
     type: git
     url: https://github.com/ros2/rviz.git
-    version: 15.0.4
+    version: 15.0.17
   ros2/spdlog_vendor:
     type: git
     url: https://github.com/ros2/spdlog_vendor.git
@@ -398,7 +398,7 @@ repositories:
   ros2/sros2:
     type: git
     url: https://github.com/ros2/sros2.git
-    version: 0.15.2
+    version: 0.15.5
   ros2/system_tests:
     type: git
     url: https://github.com/ros2/system_tests.git
@@ -406,23 +406,23 @@ repositories:
   ros2/test_interface_files:
     type: git
     url: https://github.com/ros2/test_interface_files.git
-    version: 0.13.0
+    version: 0.13.1
   ros2/tinyxml2_vendor:
     type: git
     url: https://github.com/ros2/tinyxml2_vendor.git
-    version: 0.10.0
+    version: 0.10.1
   ros2/tlsf:
     type: git
     url: https://github.com/ros2/tlsf.git
-    version: 0.10.1
+    version: 0.10.2
   ros2/unique_identifier_msgs:
     type: git
     url: https://github.com/ros2/unique_identifier_msgs.git
-    version: 2.7.0
+    version: 2.7.1
   ros2/urdf:
     type: git
     url: https://github.com/ros2/urdf.git
-    version: 2.12.2
+    version: 2.12.3
   ros2/yaml_cpp_vendor:
     type: git
     url: https://github.com/ros2/yaml_cpp_vendor.git

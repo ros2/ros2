@@ -17,7 +17,7 @@ GITHUB_STEP_SUMMARY="${GITHUB_STEP_SUMMARY:-/dev/null}"
 watched='pixi\.(toml|lock)|\.github/workflows/pixi-lock\.yaml|\.github/scripts/pixi-lock-[a-z-]+\.sh'
 
 changed="$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}/files" \
-  --paginate --jq '.[].filename')"
+  --paginate --jq '.[] | .filename, (.previous_filename // empty)')"
 
 if grep -qxE "${watched}" <<< "${changed}"; then
   echo 'pixi=true' >> "${GITHUB_OUTPUT}"
